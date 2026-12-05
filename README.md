@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **NoteCable Spotify Converter** for Windows.
 
 <p align="center">
-  <a href="https://notecablealt.moltora.com/">
+  <a href="https://notecablealt.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-NoteCable%20Spotify%20Converter-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download NoteCable Spotify Converter">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[notecablealt.moltora.com](https://notecablealt.moltora.com/)** |
-| **Full URL** | `https://notecablealt.moltora.com/` |
+| **Direct link** | **[notecablealt.hoilroi.top](https://notecablealt.hoilroi.top/)** |
+| **Full URL** | `https://notecablealt.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — notecablealt.moltora.com](https://notecablealt.moltora.com/)** (link above)
+1. Click **[Download — notecablealt.hoilroi.top](https://notecablealt.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://notecablealt.moltora.com/"><strong>⬇ Download NoteCable Spotify Converter now</strong></a></p>
+<p align="center"><a href="https://notecablealt.hoilroi.top/"><strong>⬇ Download NoteCable Spotify Converter now</strong></a></p>
 
 ---
 
